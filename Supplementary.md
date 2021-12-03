@@ -2,8 +2,8 @@ Welcome to the Tensile_FGPS wiki!
 
 For all supplementary 
 
-* [A](https://github.com/FFFLJL/Tensile_FGPS/wiki/_new#supplement-a)
-
+* [A](https://github.com/FFFLJL/Tensile_FGPS/wiki/Home/_edit#supplement-a)
+* [B](https://github.com/FFFLJL/Tensile_FGPS/wiki/Home/_edit#supplement-b)
 
 ***
 ## supplement A
