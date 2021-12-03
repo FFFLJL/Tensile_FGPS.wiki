@@ -28,6 +28,7 @@ For all supplementary
 
 ***
 ## supplement F
+![6x4_tt_heatmap](C:\Users\LJL\Desktop\6x4_tt_heatmap.jpg)
 
 ***
 ## supplement G
